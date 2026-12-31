@@ -177,8 +177,6 @@ jar --create --file EchoChat-Client.jar --main-class com.echochat.LoginGUI -C bi
 
 ---
 
-## License & Attribution
+## License
 
-Licensed under the [MIT License](LICENSE).
-
-Original base repository copyright (c) 2025 Shreya R; upgraded and expanded with pure-Java authentication, protocol hardening, persistent history, server-relayed file transfer, and redesigned Swing UI.
+This project is licensed under the [MIT License](LICENSE).
