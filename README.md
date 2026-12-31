@@ -177,6 +177,33 @@ jar --create --file EchoChat-Client.jar --main-class com.echochat.LoginGUI -C bi
 
 ---
 
+## Contributing
+
+Contributions are welcome! To propose a change:
+
+1. Fork the repository and create a feature branch:
+   ```bash
+   git checkout -b feature/your-feature
+   ```
+2. Make your changes and verify the strict build passes:
+   ```bash
+   javac -encoding UTF-8 -Xlint:all -Werror -d bin src/com/echochat/*.java
+   ```
+3. Commit, push, and open a Pull Request:
+   ```bash
+   git commit -m "Describe your change"
+   git push origin feature/your-feature
+   ```
+
+---
+
+## Author & Attribution
+
+- **Shreya R** — Creator & Original Author ([@shreyar29](https://github.com/shreyar29))
+- Built with pure Java (JDK 17+ standard library) — zero external dependencies.
+
+---
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
