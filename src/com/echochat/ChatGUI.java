@@ -181,12 +181,11 @@ public class ChatGUI {
         activeChatSub.setFont(new Font("SansSerif", Font.PLAIN, 12));
         activeChatSub.setForeground(LoginGUI.TEXT_MUTED);
 
-        JPanel headerText = new JPanel();
-        headerText.setLayout(new BoxLayout(headerText, BoxLayout.Y_AXIS));
+        JPanel headerText = new JPanel(new GridLayout(2, 1, 0, 2));
         headerText.setBackground(LoginGUI.SURFACE);
         headerText.add(activeChatTitle);
         headerText.add(activeChatSub);
-        chatHeader.add(headerText, BorderLayout.WEST);
+        chatHeader.add(headerText, BorderLayout.CENTER);
 
         chatPane = new JTextPane();
         chatPane.setEditable(false);
@@ -428,6 +427,8 @@ public class ChatGUI {
             activeChatTitle.setText(conversationKey);
             activeChatSub.setText("Direct message");
         }
+        activeChatTitle.revalidate();
+        activeChatSub.revalidate();
 
         updateAttachButtonState();
         renderActiveConversation();

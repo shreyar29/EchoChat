@@ -60,24 +60,20 @@ public class LoginGUI {
         root.setBorder(new EmptyBorder(24, 28, 24, 28));
 
         // Header
-        JPanel header = new JPanel();
-        header.setLayout(new BoxLayout(header, BoxLayout.Y_AXIS));
+        JPanel header = new JPanel(new BorderLayout(0, 4));
         header.setBackground(BG_DARK);
         header.setBorder(new EmptyBorder(0, 0, 18, 0));
 
-        JLabel title = new JLabel("EchoChat");
+        JLabel title = new JLabel("EchoChat", SwingConstants.CENTER);
         title.setFont(new Font("SansSerif", Font.BOLD, 28));
         title.setForeground(TEXT_PRIMARY);
-        title.setAlignmentX(Component.CENTER_ALIGNMENT);
 
-        JLabel subtitle = new JLabel("Pure Java Socket Messenger");
+        JLabel subtitle = new JLabel("Pure Java Socket Messenger", SwingConstants.CENTER);
         subtitle.setFont(new Font("SansSerif", Font.PLAIN, 13));
         subtitle.setForeground(TEXT_MUTED);
-        subtitle.setAlignmentX(Component.CENTER_ALIGNMENT);
 
-        header.add(title);
-        header.add(Box.createVerticalStrut(4));
-        header.add(subtitle);
+        header.add(title, BorderLayout.CENTER);
+        header.add(subtitle, BorderLayout.SOUTH);
 
         // Card panel
         JPanel card = new JPanel(new GridBagLayout());

@@ -166,7 +166,14 @@ jar --create --file EchoChat-Client.jar --main-class com.echochat.LoginGUI -C bi
 
 ## Screenshots
 
-> Add screenshots of `LoginGUI` and `ChatGUI` in a `docs/` folder (e.g., `docs/login.png`, `docs/chat.png`) and embed them here for the best GitHub portfolio presentation.
+### Sign In & Registration (`LoginGUI`)
+![EchoChat Sign In](docs/login.png)
+
+### Group Chat with Unread Badges & Typing Indicator (`ChatGUI`)
+![EchoChat Group Chat](docs/chat.png)
+
+### Direct Message View (`ChatGUI`)
+![EchoChat Direct Message](docs/chat-dm.png)
 
 ---
 
