@@ -1,0 +1,21 @@
+# Build output
+bin/
+*.class
+*.jar
+
+# Runtime data & credentials (do not commit!)
+users.txt
+*.tmp
+*.log
+history.log
+downloads/
+
+# IDE metadata (optional local configs)
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
